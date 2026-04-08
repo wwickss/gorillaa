@@ -42,11 +42,13 @@ partial class Form1
         // 
         // zastavky
         // 
+        zastavky.DisplayMember = "Name";
         zastavky.FormattingEnabled = true;
         zastavky.Location = new System.Drawing.Point(89, 22);
         zastavky.Name = "zastavky";
         zastavky.Size = new System.Drawing.Size(254, 23);
         zastavky.TabIndex = 0;
+        zastavky.ValueMember = "Id";
         // 
         // comboBox2
         // 
@@ -107,6 +109,7 @@ partial class Form1
         Controls.Add(comboBox2);
         Controls.Add(zastavky);
         Text = "Odjezdy autobusů";
+        Load += Form1_Load;
         ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
         ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
         ResumeLayout(false);
